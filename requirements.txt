@@ -1,0 +1,14 @@
+streamlit
+streamlit-mic-recorder
+groq
+python-dotenv
+google-generativeai
+dateparser
+numpy
+sounddevice
+scipy
+gooey
+moviepy
+gtts
+syncsdk
+sync
